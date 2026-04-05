@@ -1,0 +1,24 @@
+# Build artifacts
+/target/
+
+# Cargo lockfile (binary crate, no need to lock deps)
+Cargo.lock
+
+# IDE / editor noise
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Binary outputs
+*.bin
+*.img
+*.elf
+*.o
+*.d
+
+# Debug artifacts
+*.dwarf
+*.map

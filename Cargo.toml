@@ -1,0 +1,23 @@
+[package]
+name = "restaurant-kernel"
+version = "0.1.0"
+edition = "2021"
+description = "A bare-metal AArch64 kernel written in Rust"
+
+[[bin]]
+name = "restaurant-kernel"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.dev]
+opt-level = 2
+debug = true
+lto = false
+
+[profile.release]
+opt-level = 2
+debug = false
+lto = true
+codegen-units = 1
+panic = "abort"
